@@ -96,7 +96,7 @@ dotnet run
 **Ali Abdullah**
 Semester 2 — OOP Project — 2026
 
-[![GitHub](https://img.shields.io/badge/GitHub-AliAbdullahHub01-a855f7?style=for-the-badge&logo=github)](https://github.com/AliAbdullahHub01)
+[![GitHub](https://img.shields.io/badge/GitHub-Ali_Abdullah-a855f7?style=for-the-badge&logo=github)](https://github.com/AliAbdullahHub01)
 
 </div>
 
